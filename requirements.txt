@@ -1,0 +1,14 @@
+# DDID main reproduction environment (Python 3.12, CPU).
+# Pinned versions used for the synthetic, nonlinear and real-data CPU scripts.
+# Install with:
+#   python -m pip install -r requirements.txt
+numpy==2.5.4
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==2.3.3
+statsmodels==0.15.0
+networkx==3.7
+psutil==7.2.2
+matplotlib==3.11.0
+torch==2.15.0
+anndata==0.13.4
